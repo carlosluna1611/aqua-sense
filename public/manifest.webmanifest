@@ -1,0 +1,16 @@
+{
+  "name": "AquaSense — Monitoreo de Tanques",
+  "short_name": "AquaSense",
+  "description": "Visibilidad y tranquilidad sobre tus reservas de agua en tiempo real.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#06121E",
+  "theme_color": "#0284C7",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
